@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.estudioam.agendadocente",
+        "sha256_cert_fingerprints": ["CC:77:E7:3A:43:1C:FE:49:90:6F:6D:2C:A4:CC:55:89:58:68:59:57:19:2F:35:CC:51:8D:92:EE:8C:71:20:29"]
+      }
+    }]
